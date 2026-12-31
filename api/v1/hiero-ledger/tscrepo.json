@@ -1266,7 +1266,7 @@
   }
  ],
  "row_count": 111,
- "generated_at": "2026-12-26T15:29:54.293468+00:00",
+ "generated_at": "2026-12-31T16:57:29.573436+00:00",
  "stale": false,
  "periods": {
   "7d": [],
@@ -1305,17 +1305,6 @@
     "last_active": "2026-12-10 17:23:20+00:00"
    },
    {
-    "account": "hendrikebbers",
-    "repo": "hiero-ledger/hiero-solo-action",
-    "repo_role": "maintainer",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-11-29 10:36:38+00:00"
-   },
-   {
     "account": "kantorcodes",
     "repo": "hiero-ledger/hiero-consensus-specifications",
     "repo_role": "maintainer",
@@ -1325,17 +1314,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-16 15:05:20+00:00"
-   },
-   {
-    "account": "popowycz",
-    "repo": "hiero-ledger/hiero",
-    "repo_role": "maintainer",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-01 15:35:16+00:00"
    },
    {
     "account": "stoqnkpL",
