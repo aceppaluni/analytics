@@ -33177,7 +33177,7 @@
   }
  ],
  "row_count": 3012,
- "generated_at": "2026-12-31T16:57:29.556257+00:00",
+ "generated_at": "2027-01-01T17:05:03.492223+00:00",
  "stale": false,
  "periods": {
   "7d": [
@@ -33186,8 +33186,8 @@
     "repo": "hiero-ledger/hiero-website",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 6,
-    "merges_done": 6,
+    "reviews_given": 3,
+    "merges_done": 3,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-26 10:12:36+00:00"
@@ -33263,8 +33263,8 @@
     "repo": "hiero-ledger/hiero-website",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 6,
-    "merges_done": 6,
+    "reviews_given": 3,
+    "merges_done": 3,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-26 10:12:36+00:00"
@@ -33362,8 +33362,8 @@
     "repo": "hiero-ledger/hiero-website",
     "members_active": 2,
     "prs_opened": 1,
-    "reviews_given": 6,
-    "merges_done": 6,
+    "reviews_given": 3,
+    "merges_done": 3,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-30 22:19:12+00:00"
@@ -33403,17 +33403,6 @@
    },
    {
     "team": "hiero-consensus-node-ci-codeowners",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-25 03:36:48+00:00"
-   },
-   {
-    "team": "hiero-consensus-node-ci-codeowners",
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 1,
     "prs_opened": 0,
@@ -33437,35 +33426,13 @@
    {
     "team": "hiero-consensus-node-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 3,
-    "prs_opened": 3,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 2,
-    "labels_applied": 2,
-    "last_active": "2026-12-30 13:23:10+00:00"
-   },
-   {
-    "team": "hiero-consensus-node-execution-codeowners",
-    "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 1,
-    "prs_opened": 1,
+    "prs_opened": 0,
     "reviews_given": 0,
     "merges_done": 0,
     "issues_opened": 1,
     "labels_applied": 1,
-    "last_active": "2026-12-24 21:36:22+00:00"
-   },
-   {
-    "team": "hiero-consensus-node-foundation-codeowners",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-25 03:36:48+00:00"
+    "last_active": "2026-12-30 13:23:10+00:00"
    },
    {
     "team": "hiero-consensus-node-maintainers",
@@ -33576,17 +33543,6 @@
     "issues_opened": 1,
     "labels_applied": 1,
     "last_active": "2026-12-30 13:23:10+00:00"
-   },
-   {
-    "team": "hiero-cryptography-committers",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-25 03:36:48+00:00"
    },
    {
     "team": "hiero-did-sdk-committers",
@@ -34088,8 +34044,8 @@
     "repo": "hiero-ledger/hiero-website",
     "members_active": 2,
     "prs_opened": 1,
-    "reviews_given": 6,
-    "merges_done": 6,
+    "reviews_given": 3,
+    "merges_done": 3,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-30 22:19:12+00:00"
@@ -34272,17 +34228,6 @@
    },
    {
     "team": "hiero-sdk-python-committers",
-    "repo": "hiero-ledger/hiero-sdk-python",
-    "members_active": 3,
-    "prs_opened": 0,
-    "reviews_given": 16,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 3,
-    "last_active": "2026-12-30 13:48:01+00:00"
-   },
-   {
-    "team": "hiero-sdk-python-committers",
     "repo": "hiero-ledger/hiero-enterprise-java",
     "members_active": 1,
     "prs_opened": 0,
@@ -34294,11 +34239,22 @@
    },
    {
     "team": "hiero-sdk-python-committers",
+    "repo": "hiero-ledger/hiero-sdk-python",
+    "members_active": 2,
+    "prs_opened": 0,
+    "reviews_given": 8,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 3,
+    "last_active": "2026-12-30 13:48:01+00:00"
+   },
+   {
+    "team": "hiero-sdk-python-committers",
     "repo": "hiero-ledger/hiero-website",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 6,
-    "merges_done": 6,
+    "reviews_given": 3,
+    "merges_done": 3,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-26 10:12:36+00:00"
@@ -34341,8 +34297,8 @@
     "repo": "hiero-ledger/hiero-website",
     "members_active": 3,
     "prs_opened": 1,
-    "reviews_given": 7,
-    "merges_done": 7,
+    "reviews_given": 4,
+    "merges_done": 4,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-30 22:19:12+00:00"
@@ -34385,8 +34341,8 @@
     "repo": "hiero-ledger/hiero-website",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 6,
-    "merges_done": 6,
+    "reviews_given": 3,
+    "merges_done": 3,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-26 10:12:36+00:00"
@@ -34583,8 +34539,8 @@
     "repo": "hiero-ledger/hiero-website",
     "members_active": 2,
     "prs_opened": 1,
-    "reviews_given": 6,
-    "merges_done": 6,
+    "reviews_given": 3,
+    "merges_done": 3,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-30 22:19:12+00:00"
@@ -34701,33 +34657,22 @@
    },
    {
     "team": "hiero-website-committers",
-    "repo": "hiero-ledger/hiero-website",
+    "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 3,
-    "prs_opened": 1,
+    "prs_opened": 0,
     "reviews_given": 7,
-    "merges_done": 7,
+    "merges_done": 3,
     "issues_opened": 0,
     "labels_applied": 0,
-    "last_active": "2026-12-30 22:19:12+00:00"
+    "last_active": "2026-12-31 15:45:46+00:00"
    },
    {
     "team": "hiero-website-committers",
-    "repo": "hiero-ledger/hiero-sdk-python",
-    "members_active": 3,
-    "prs_opened": 0,
-    "reviews_given": 7,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-31 15:45:46+00:00"
-   },
-   {
-    "team": "hiero-website-maintainers",
     "repo": "hiero-ledger/hiero-website",
     "members_active": 3,
     "prs_opened": 1,
-    "reviews_given": 7,
-    "merges_done": 7,
+    "reviews_given": 4,
+    "merges_done": 4,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-30 22:19:12+00:00"
@@ -34742,6 +34687,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-31 15:45:46+00:00"
+   },
+   {
+    "team": "hiero-website-maintainers",
+    "repo": "hiero-ledger/hiero-website",
+    "members_active": 3,
+    "prs_opened": 1,
+    "reviews_given": 4,
+    "merges_done": 4,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-30 22:19:12+00:00"
    },
    {
     "team": "homebrew-tools-committers",
@@ -34865,23 +34821,12 @@
     "last_active": "2026-12-29 08:33:00+00:00"
    },
    {
-    "team": "roadmap-viewers",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-25 03:36:48+00:00"
-   },
-   {
     "team": "sdk-collaboration-hub-committers",
     "repo": "hiero-ledger/hiero-website",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 6,
-    "merges_done": 6,
+    "reviews_given": 3,
+    "merges_done": 3,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-26 10:12:36+00:00"
@@ -35618,9 +35563,9 @@
     "team": "github-maintainers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 3,
-    "prs_opened": 6,
-    "reviews_given": 38,
-    "merges_done": 7,
+    "prs_opened": 4,
+    "reviews_given": 34,
+    "merges_done": 6,
     "issues_opened": 6,
     "labels_applied": 5,
     "last_active": "2026-12-23 04:49:59+00:00"
@@ -35747,24 +35692,13 @@
     "last_active": "2026-12-07 15:14:59+00:00"
    },
    {
-    "team": "github-maintainers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 10:46:21+00:00"
-   },
-   {
     "team": "governance-write",
     "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 16,
-    "prs_opened": 48,
-    "reviews_given": 240,
-    "merges_done": 46,
-    "issues_opened": 48,
+    "members_active": 15,
+    "prs_opened": 41,
+    "reviews_given": 226,
+    "merges_done": 43,
+    "issues_opened": 44,
     "labels_applied": 52,
     "last_active": "2026-12-30 13:23:10+00:00"
    },
@@ -35773,8 +35707,8 @@
     "repo": "hiero-ledger/hiero-mirror-node",
     "members_active": 3,
     "prs_opened": 34,
-    "reviews_given": 216,
-    "merges_done": 103,
+    "reviews_given": 199,
+    "merges_done": 97,
     "issues_opened": 12,
     "labels_applied": 53,
     "last_active": "2026-12-29 15:35:40+00:00"
@@ -35784,8 +35718,8 @@
     "repo": "hiero-ledger/hiero-mirror-node-explorer",
     "members_active": 4,
     "prs_opened": 54,
-    "reviews_given": 115,
-    "merges_done": 108,
+    "reviews_given": 114,
+    "merges_done": 107,
     "issues_opened": 4,
     "labels_applied": 5,
     "last_active": "2026-12-31 16:23:50+00:00"
@@ -35795,10 +35729,10 @@
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 5,
     "prs_opened": 12,
-    "reviews_given": 144,
-    "merges_done": 20,
-    "issues_opened": 34,
-    "labels_applied": 65,
+    "reviews_given": 120,
+    "merges_done": 19,
+    "issues_opened": 31,
+    "labels_applied": 54,
     "last_active": "2026-12-30 16:02:24+00:00"
    },
    {
@@ -35806,8 +35740,8 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 4,
     "prs_opened": 15,
-    "reviews_given": 31,
-    "merges_done": 19,
+    "reviews_given": 23,
+    "merges_done": 18,
     "issues_opened": 9,
     "labels_applied": 7,
     "last_active": "2026-12-30 12:23:15+00:00"
@@ -35946,17 +35880,6 @@
    },
    {
     "team": "governance-write",
-    "repo": "hiero-ledger/hiero",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 14:42:34+00:00"
-   },
-   {
-    "team": "governance-write",
     "repo": "hiero-ledger/hiero-cli",
     "members_active": 1,
     "prs_opened": 1,
@@ -35976,17 +35899,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-18 12:36:53+00:00"
-   },
-   {
-    "team": "governance-write",
-    "repo": "hiero-ledger/hiero-hederium",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 15:52:46+00:00"
    },
    {
     "team": "governance-write",
@@ -36044,17 +35956,6 @@
     "last_active": "2026-12-18 14:23:37+00:00"
    },
    {
-    "team": "governance-write",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 10:46:21+00:00"
-   },
-   {
     "team": "hashgraph-online-standards-sdk-js-committers",
     "repo": "hiero-ledger/hiero-consensus-specifications",
     "members_active": 1,
@@ -36081,7 +35982,7 @@
     "repo": "hiero-ledger/heka-identity-platform",
     "members_active": 2,
     "prs_opened": 6,
-    "reviews_given": 12,
+    "reviews_given": 5,
     "merges_done": 10,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -36114,7 +36015,7 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 2,
     "prs_opened": 0,
-    "reviews_given": 6,
+    "reviews_given": 5,
     "merges_done": 2,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -36179,11 +36080,11 @@
     "team": "hiero-block-node-committers",
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 5,
-    "prs_opened": 19,
-    "reviews_given": 254,
-    "merges_done": 30,
-    "issues_opened": 44,
-    "labels_applied": 92,
+    "prs_opened": 18,
+    "reviews_given": 221,
+    "merges_done": 28,
+    "issues_opened": 40,
+    "labels_applied": 78,
     "last_active": "2026-12-30 11:48:42+00:00"
    },
    {
@@ -36191,8 +36092,8 @@
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 3,
     "prs_opened": 2,
-    "reviews_given": 30,
-    "merges_done": 5,
+    "reviews_given": 27,
+    "merges_done": 4,
     "issues_opened": 4,
     "labels_applied": 6,
     "last_active": "2026-12-23 04:49:59+00:00"
@@ -36257,10 +36158,10 @@
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 3,
     "prs_opened": 11,
-    "reviews_given": 141,
-    "merges_done": 20,
-    "issues_opened": 33,
-    "labels_applied": 65,
+    "reviews_given": 117,
+    "merges_done": 19,
+    "issues_opened": 30,
+    "labels_applied": 54,
     "last_active": "2026-12-30 11:48:12+00:00"
    },
    {
@@ -36279,10 +36180,10 @@
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 2,
     "prs_opened": 8,
-    "reviews_given": 134,
-    "merges_done": 20,
-    "issues_opened": 28,
-    "labels_applied": 58,
+    "reviews_given": 110,
+    "merges_done": 19,
+    "issues_opened": 25,
+    "labels_applied": 47,
     "last_active": "2026-12-19 04:10:22+00:00"
    },
    {
@@ -36344,9 +36245,9 @@
     "team": "hiero-consensus-node-ci-codeowners",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 3,
-    "prs_opened": 21,
-    "reviews_given": 89,
-    "merges_done": 14,
+    "prs_opened": 19,
+    "reviews_given": 86,
+    "merges_done": 13,
     "issues_opened": 21,
     "labels_applied": 36,
     "last_active": "2026-12-25 03:36:48+00:00"
@@ -36431,11 +36332,11 @@
    {
     "team": "hiero-consensus-node-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 26,
-    "prs_opened": 143,
-    "reviews_given": 649,
-    "merges_done": 129,
-    "issues_opened": 120,
+    "members_active": 25,
+    "prs_opened": 134,
+    "reviews_given": 600,
+    "merges_done": 122,
+    "issues_opened": 116,
     "labels_applied": 87,
     "last_active": "2026-12-30 13:23:10+00:00"
    },
@@ -36443,8 +36344,8 @@
     "team": "hiero-consensus-node-committers",
     "repo": "hiero-ledger/hiero-mirror-node",
     "members_active": 1,
-    "prs_opened": 16,
-    "reviews_given": 76,
+    "prs_opened": 14,
+    "reviews_given": 75,
     "merges_done": 5,
     "issues_opened": 3,
     "labels_applied": 7,
@@ -36456,7 +36357,7 @@
     "members_active": 5,
     "prs_opened": 5,
     "reviews_given": 84,
-    "merges_done": 6,
+    "merges_done": 5,
     "issues_opened": 9,
     "labels_applied": 0,
     "last_active": "2026-12-24 14:33:39+00:00"
@@ -36466,7 +36367,7 @@
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 3,
     "prs_opened": 0,
-    "reviews_given": 68,
+    "reviews_given": 61,
     "merges_done": 8,
     "issues_opened": 3,
     "labels_applied": 0,
@@ -36478,7 +36379,7 @@
     "members_active": 1,
     "prs_opened": 0,
     "reviews_given": 23,
-    "merges_done": 19,
+    "merges_done": 18,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-22 12:08:34+00:00"
@@ -36488,7 +36389,7 @@
     "repo": "hiero-ledger/hiero-improvement-proposals",
     "members_active": 4,
     "prs_opened": 4,
-    "reviews_given": 19,
+    "reviews_given": 18,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -36510,7 +36411,7 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 2,
+    "reviews_given": 1,
     "merges_done": 0,
     "issues_opened": 2,
     "labels_applied": 0,
@@ -36542,10 +36443,10 @@
     "team": "hiero-consensus-node-consensus-codeowners",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 5,
-    "prs_opened": 48,
-    "reviews_given": 112,
-    "merges_done": 44,
-    "issues_opened": 59,
+    "prs_opened": 42,
+    "reviews_given": 102,
+    "merges_done": 42,
+    "issues_opened": 56,
     "labels_applied": 1,
     "last_active": "2026-12-18 17:58:47+00:00"
    },
@@ -36586,10 +36487,10 @@
     "team": "hiero-consensus-node-execution-codeowners",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 10,
-    "prs_opened": 75,
-    "reviews_given": 300,
-    "merges_done": 73,
-    "issues_opened": 28,
+    "prs_opened": 71,
+    "reviews_given": 263,
+    "merges_done": 70,
+    "issues_opened": 26,
     "labels_applied": 7,
     "last_active": "2026-12-24 21:36:22+00:00"
    },
@@ -36642,8 +36543,8 @@
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 5,
     "prs_opened": 25,
-    "reviews_given": 201,
-    "merges_done": 18,
+    "reviews_given": 199,
+    "merges_done": 17,
     "issues_opened": 34,
     "labels_applied": 76,
     "last_active": "2026-12-25 03:36:48+00:00"
@@ -36663,10 +36564,10 @@
     "team": "hiero-consensus-node-internal-contributors",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 6,
-    "prs_opened": 41,
-    "reviews_given": 141,
-    "merges_done": 33,
-    "issues_opened": 37,
+    "prs_opened": 35,
+    "reviews_given": 136,
+    "merges_done": 30,
+    "issues_opened": 34,
     "labels_applied": 41,
     "last_active": "2026-12-23 02:22:46+00:00"
    },
@@ -36674,10 +36575,10 @@
     "team": "hiero-consensus-node-maintainers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 10,
-    "prs_opened": 48,
-    "reviews_given": 229,
-    "merges_done": 46,
-    "issues_opened": 47,
+    "prs_opened": 41,
+    "reviews_given": 217,
+    "merges_done": 43,
+    "issues_opened": 43,
     "labels_applied": 49,
     "last_active": "2026-12-30 13:23:10+00:00"
    },
@@ -36727,17 +36628,6 @@
    },
    {
     "team": "hiero-consensus-node-maintainers",
-    "repo": "hiero-ledger/hiero-json-rpc-relay",
-    "members_active": 3,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 3,
-    "labels_applied": 0,
-    "last_active": "2026-12-30 05:53:10+00:00"
-   },
-   {
-    "team": "hiero-consensus-node-maintainers",
     "repo": "hiero-ledger/hiero-mirror-node-explorer",
     "members_active": 1,
     "prs_opened": 3,
@@ -36746,6 +36636,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-22 03:22:44+00:00"
+   },
+   {
+    "team": "hiero-consensus-node-maintainers",
+    "repo": "hiero-ledger/hiero-json-rpc-relay",
+    "members_active": 3,
+    "prs_opened": 0,
+    "reviews_given": 2,
+    "merges_done": 0,
+    "issues_opened": 3,
+    "labels_applied": 0,
+    "last_active": "2026-12-30 05:53:10+00:00"
    },
    {
     "team": "hiero-consensus-node-maintainers",
@@ -36784,10 +36685,10 @@
     "team": "hiero-consensus-node-release-engineers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 6,
-    "prs_opened": 21,
-    "reviews_given": 99,
-    "merges_done": 14,
-    "issues_opened": 10,
+    "prs_opened": 18,
+    "reviews_given": 92,
+    "merges_done": 12,
+    "issues_opened": 9,
     "labels_applied": 7,
     "last_active": "2026-12-23 04:49:59+00:00"
    },
@@ -36895,8 +36796,8 @@
     "repo": "hiero-ledger/hiero-mirror-node",
     "members_active": 2,
     "prs_opened": 6,
-    "reviews_given": 152,
-    "merges_done": 76,
+    "reviews_given": 136,
+    "merges_done": 70,
     "issues_opened": 4,
     "labels_applied": 31,
     "last_active": "2026-12-29 15:35:40+00:00"
@@ -36905,10 +36806,10 @@
     "team": "hiero-consensus-node-release-managers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 6,
-    "prs_opened": 27,
-    "reviews_given": 105,
-    "merges_done": 29,
-    "issues_opened": 28,
+    "prs_opened": 21,
+    "reviews_given": 97,
+    "merges_done": 27,
+    "issues_opened": 25,
     "labels_applied": 9,
     "last_active": "2026-12-23 23:51:24+00:00"
    },
@@ -36918,7 +36819,7 @@
     "members_active": 3,
     "prs_opened": 1,
     "reviews_given": 15,
-    "merges_done": 3,
+    "merges_done": 2,
     "issues_opened": 1,
     "labels_applied": 0,
     "last_active": "2026-12-18 18:25:50+00:00"
@@ -36939,7 +36840,7 @@
     "repo": "hiero-ledger/hiero-improvement-proposals",
     "members_active": 3,
     "prs_opened": 3,
-    "reviews_given": 6,
+    "reviews_given": 5,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -36972,7 +36873,7 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 3,
     "prs_opened": 0,
-    "reviews_given": 3,
+    "reviews_given": 2,
     "merges_done": 0,
     "issues_opened": 3,
     "labels_applied": 0,
@@ -36994,7 +36895,7 @@
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
     "prs_opened": 1,
-    "reviews_given": 58,
+    "reviews_given": 55,
     "merges_done": 3,
     "issues_opened": 3,
     "labels_applied": 3,
@@ -37005,7 +36906,7 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 2,
+    "reviews_given": 1,
     "merges_done": 0,
     "issues_opened": 2,
     "labels_applied": 0,
@@ -37059,10 +36960,10 @@
     "team": "hiero-contracts-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 11,
-    "prs_opened": 74,
-    "reviews_given": 243,
-    "merges_done": 70,
-    "issues_opened": 18,
+    "prs_opened": 70,
+    "reviews_given": 206,
+    "merges_done": 67,
+    "issues_opened": 16,
     "labels_applied": 2,
     "last_active": "2026-12-22 20:54:45+00:00"
    },
@@ -37071,8 +36972,8 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 5,
     "prs_opened": 24,
-    "reviews_given": 71,
-    "merges_done": 18,
+    "reviews_given": 67,
+    "merges_done": 17,
     "issues_opened": 43,
     "labels_applied": 26,
     "last_active": "2026-12-31 12:46:42+00:00"
@@ -37082,21 +36983,21 @@
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 3,
     "prs_opened": 8,
-    "reviews_given": 66,
-    "merges_done": 12,
-    "issues_opened": 29,
-    "labels_applied": 58,
+    "reviews_given": 49,
+    "merges_done": 11,
+    "issues_opened": 26,
+    "labels_applied": 47,
     "last_active": "2026-12-19 04:10:22+00:00"
    },
    {
     "team": "hiero-contracts-committers",
     "repo": "hiero-ledger/solo",
     "members_active": 1,
-    "prs_opened": 15,
+    "prs_opened": 13,
     "reviews_given": 31,
     "merges_done": 0,
-    "issues_opened": 12,
-    "labels_applied": 25,
+    "issues_opened": 11,
+    "labels_applied": 23,
     "last_active": "2026-12-23 10:45:56+00:00"
    },
    {
@@ -37145,17 +37046,6 @@
    },
    {
     "team": "hiero-contracts-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 12:00:28+00:00"
-   },
-   {
-    "team": "hiero-contracts-committers",
     "repo": "hiero-ledger/governance",
     "members_active": 1,
     "prs_opened": 1,
@@ -37181,7 +37071,7 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 2,
+    "reviews_given": 1,
     "merges_done": 0,
     "issues_opened": 2,
     "labels_applied": 0,
@@ -37203,8 +37093,8 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 2,
     "prs_opened": 15,
-    "reviews_given": 30,
-    "merges_done": 19,
+    "reviews_given": 22,
+    "merges_done": 18,
     "issues_opened": 8,
     "labels_applied": 7,
     "last_active": "2026-12-30 12:23:15+00:00"
@@ -37214,7 +37104,7 @@
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
     "prs_opened": 1,
-    "reviews_given": 58,
+    "reviews_given": 55,
     "merges_done": 3,
     "issues_opened": 3,
     "labels_applied": 3,
@@ -37247,8 +37137,8 @@
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 5,
     "prs_opened": 31,
-    "reviews_given": 145,
-    "merges_done": 23,
+    "reviews_given": 143,
+    "merges_done": 22,
     "issues_opened": 32,
     "labels_applied": 36,
     "last_active": "2026-12-25 03:36:48+00:00"
@@ -37270,7 +37160,7 @@
     "members_active": 2,
     "prs_opened": 5,
     "reviews_given": 58,
-    "merges_done": 6,
+    "merges_done": 5,
     "issues_opened": 9,
     "labels_applied": 0,
     "last_active": "2026-12-23 21:00:35+00:00"
@@ -37281,39 +37171,28 @@
     "members_active": 1,
     "prs_opened": 0,
     "reviews_given": 12,
-    "merges_done": 1,
+    "merges_done": 0,
     "issues_opened": 1,
     "labels_applied": 0,
     "last_active": "2026-12-22 20:20:39+00:00"
    },
    {
     "team": "hiero-did-sdk-committers",
-    "repo": "hiero-ledger/heka-identity-platform",
+    "repo": "hiero-ledger/hiero-improvement-proposals",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 8,
+    "reviews_given": 4,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
-    "last_active": "2026-12-18 12:50:48+00:00"
+    "last_active": "2026-12-30 15:30:28+00:00"
    },
    {
     "team": "hiero-did-sdk-committers",
-    "repo": "hiero-ledger/hiero-improvement-proposals",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 4,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-30 15:30:28+00:00"
-   },
-   {
-    "team": "hiero-did-sdk-js-committers",
     "repo": "hiero-ledger/heka-identity-platform",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 8,
+    "reviews_given": 1,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -37329,6 +37208,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-30 15:30:28+00:00"
+   },
+   {
+    "team": "hiero-did-sdk-js-committers",
+    "repo": "hiero-ledger/heka-identity-platform",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-18 12:50:48+00:00"
    },
    {
     "team": "hiero-did-sdk-js-maintainers",
@@ -37420,17 +37310,6 @@
    },
    {
     "team": "hiero-did-sdk-python-committers",
-    "repo": "hiero-ledger/heka-identity-platform",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 8,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-18 12:50:48+00:00"
-   },
-   {
-    "team": "hiero-did-sdk-python-committers",
     "repo": "hiero-ledger/hiero-improvement-proposals",
     "members_active": 1,
     "prs_opened": 0,
@@ -37439,6 +37318,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-30 15:30:28+00:00"
+   },
+   {
+    "team": "hiero-did-sdk-python-committers",
+    "repo": "hiero-ledger/heka-identity-platform",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-18 12:50:48+00:00"
    },
    {
     "team": "hiero-did-sdk-python-maintainers",
@@ -37522,7 +37412,7 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 3,
+    "reviews_given": 2,
     "merges_done": 1,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -37544,8 +37434,8 @@
     "repo": "hiero-ledger/hiero-enterprise-java",
     "members_active": 2,
     "prs_opened": 0,
-    "reviews_given": 41,
-    "merges_done": 25,
+    "reviews_given": 36,
+    "merges_done": 21,
     "issues_opened": 0,
     "labels_applied": 3,
     "last_active": "2026-12-30 13:49:24+00:00"
@@ -37556,7 +37446,7 @@
     "members_active": 1,
     "prs_opened": 1,
     "reviews_given": 36,
-    "merges_done": 7,
+    "merges_done": 6,
     "issues_opened": 1,
     "labels_applied": 11,
     "last_active": "2026-12-30 13:48:01+00:00"
@@ -37606,17 +37496,6 @@
     "last_active": "2026-12-10 17:23:20+00:00"
    },
    {
-    "team": "hiero-enterprise-java-maintainers",
-    "repo": "hiero-ledger/hiero-sdk-go",
-    "members_active": 1,
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-01 20:55:49+00:00"
-   },
-   {
     "team": "hiero-enterprise-java-triage",
     "repo": "hiero-ledger/hiero-website",
     "members_active": 1,
@@ -37654,7 +37533,7 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 3,
+    "reviews_given": 2,
     "merges_done": 1,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -37676,8 +37555,8 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 5,
     "prs_opened": 24,
-    "reviews_given": 71,
-    "merges_done": 18,
+    "reviews_given": 67,
+    "merges_done": 17,
     "issues_opened": 43,
     "labels_applied": 26,
     "last_active": "2026-12-31 12:46:42+00:00"
@@ -37687,21 +37566,21 @@
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 1,
     "prs_opened": 8,
-    "reviews_given": 66,
-    "merges_done": 12,
-    "issues_opened": 27,
-    "labels_applied": 58,
+    "reviews_given": 49,
+    "merges_done": 11,
+    "issues_opened": 24,
+    "labels_applied": 47,
     "last_active": "2026-12-19 04:10:22+00:00"
    },
    {
     "team": "hiero-ethereum-execution-spec-tests-committers",
     "repo": "hiero-ledger/solo",
     "members_active": 1,
-    "prs_opened": 15,
+    "prs_opened": 13,
     "reviews_given": 31,
     "merges_done": 0,
-    "issues_opened": 12,
-    "labels_applied": 25,
+    "issues_opened": 11,
+    "labels_applied": 23,
     "last_active": "2026-12-23 10:45:56+00:00"
    },
    {
@@ -37725,17 +37604,6 @@
     "issues_opened": 1,
     "labels_applied": 0,
     "last_active": "2026-12-18 16:44:52+00:00"
-   },
-   {
-    "team": "hiero-ethereum-execution-spec-tests-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 12:00:28+00:00"
    },
    {
     "team": "hiero-ethereum-execution-spec-tests-committers",
@@ -37764,7 +37632,7 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 2,
+    "reviews_given": 1,
     "merges_done": 0,
     "issues_opened": 2,
     "labels_applied": 0,
@@ -37786,8 +37654,8 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 2,
     "prs_opened": 15,
-    "reviews_given": 30,
-    "merges_done": 19,
+    "reviews_given": 22,
+    "merges_done": 18,
     "issues_opened": 8,
     "labels_applied": 7,
     "last_active": "2026-12-30 12:23:15+00:00"
@@ -37797,7 +37665,7 @@
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
     "prs_opened": 1,
-    "reviews_given": 58,
+    "reviews_given": 55,
     "merges_done": 3,
     "issues_opened": 3,
     "labels_applied": 3,
@@ -37830,8 +37698,8 @@
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 1,
     "prs_opened": 2,
-    "reviews_given": 26,
-    "merges_done": 5,
+    "reviews_given": 23,
+    "merges_done": 4,
     "issues_opened": 3,
     "labels_applied": 5,
     "last_active": "2026-12-23 04:49:59+00:00"
@@ -37895,9 +37763,9 @@
     "team": "hiero-gradle-conventions-maintainers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
-    "prs_opened": 4,
-    "reviews_given": 30,
-    "merges_done": 5,
+    "prs_opened": 2,
+    "reviews_given": 27,
+    "merges_done": 4,
     "issues_opened": 4,
     "labels_applied": 5,
     "last_active": "2026-12-23 04:49:59+00:00"
@@ -37992,17 +37860,6 @@
    },
    {
     "team": "hiero-hederium-maintainers",
-    "repo": "hiero-ledger/hiero-hederium",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 15:52:46+00:00"
-   },
-   {
-    "team": "hiero-hederium-maintainers",
     "repo": "hiero-ledger/tsc",
     "members_active": 1,
     "prs_opened": 0,
@@ -38016,9 +37873,9 @@
     "team": "hiero-improvement-proposals-committers",
     "repo": "hiero-ledger/hiero-mirror-node",
     "members_active": 3,
-    "prs_opened": 31,
-    "reviews_given": 305,
-    "merges_done": 86,
+    "prs_opened": 29,
+    "reviews_given": 288,
+    "merges_done": 80,
     "issues_opened": 7,
     "labels_applied": 37,
     "last_active": "2026-12-31 16:04:30+00:00"
@@ -38026,11 +37883,11 @@
    {
     "team": "hiero-improvement-proposals-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 12,
-    "prs_opened": 44,
-    "reviews_given": 244,
-    "merges_done": 43,
-    "issues_opened": 19,
+    "members_active": 11,
+    "prs_opened": 41,
+    "reviews_given": 212,
+    "merges_done": 40,
+    "issues_opened": 17,
     "labels_applied": 10,
     "last_active": "2026-12-30 13:23:10+00:00"
    },
@@ -38038,11 +37895,11 @@
     "team": "hiero-improvement-proposals-committers",
     "repo": "hiero-ledger/solo",
     "members_active": 3,
-    "prs_opened": 20,
+    "prs_opened": 18,
     "reviews_given": 36,
     "merges_done": 0,
-    "issues_opened": 13,
-    "labels_applied": 25,
+    "issues_opened": 12,
+    "labels_applied": 23,
     "last_active": "2026-12-30 16:02:19+00:00"
    },
    {
@@ -38050,7 +37907,7 @@
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 3,
     "prs_opened": 1,
-    "reviews_given": 71,
+    "reviews_given": 64,
     "merges_done": 8,
     "issues_opened": 2,
     "labels_applied": 0,
@@ -38073,7 +37930,7 @@
     "members_active": 2,
     "prs_opened": 0,
     "reviews_given": 24,
-    "merges_done": 19,
+    "merges_done": 18,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-22 12:08:34+00:00"
@@ -38132,17 +37989,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-16 09:40:33+00:00"
-   },
-   {
-    "team": "hiero-improvement-proposals-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 12:00:28+00:00"
    },
    {
     "team": "hiero-improvement-proposals-committers",
@@ -38380,8 +38226,8 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 6,
     "prs_opened": 39,
-    "reviews_given": 99,
-    "merges_done": 37,
+    "reviews_given": 88,
+    "merges_done": 35,
     "issues_opened": 49,
     "labels_applied": 33,
     "last_active": "2026-12-31 12:46:42+00:00"
@@ -38391,21 +38237,21 @@
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 1,
     "prs_opened": 8,
-    "reviews_given": 66,
-    "merges_done": 12,
-    "issues_opened": 27,
-    "labels_applied": 58,
+    "reviews_given": 49,
+    "merges_done": 11,
+    "issues_opened": 24,
+    "labels_applied": 47,
     "last_active": "2026-12-19 04:10:22+00:00"
    },
    {
     "team": "hiero-json-rpc-relay-committers",
     "repo": "hiero-ledger/solo",
     "members_active": 1,
-    "prs_opened": 15,
+    "prs_opened": 13,
     "reviews_given": 31,
     "merges_done": 0,
-    "issues_opened": 12,
-    "labels_applied": 25,
+    "issues_opened": 11,
+    "labels_applied": 23,
     "last_active": "2026-12-23 10:45:56+00:00"
    },
    {
@@ -38429,17 +38275,6 @@
     "issues_opened": 1,
     "labels_applied": 0,
     "last_active": "2026-12-18 16:44:52+00:00"
-   },
-   {
-    "team": "hiero-json-rpc-relay-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 12:00:28+00:00"
    },
    {
     "team": "hiero-json-rpc-relay-committers",
@@ -38468,7 +38303,7 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 2,
+    "reviews_given": 1,
     "merges_done": 0,
     "issues_opened": 2,
     "labels_applied": 0,
@@ -38490,8 +38325,8 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 2,
     "prs_opened": 15,
-    "reviews_given": 30,
-    "merges_done": 19,
+    "reviews_given": 22,
+    "merges_done": 18,
     "issues_opened": 8,
     "labels_applied": 7,
     "last_active": "2026-12-30 12:23:15+00:00"
@@ -38511,11 +38346,11 @@
     "team": "hiero-local-node-committers",
     "repo": "hiero-ledger/solo",
     "members_active": 1,
-    "prs_opened": 15,
+    "prs_opened": 13,
     "reviews_given": 31,
     "merges_done": 0,
-    "issues_opened": 12,
-    "labels_applied": 25,
+    "issues_opened": 11,
+    "labels_applied": 23,
     "last_active": "2026-12-23 10:45:56+00:00"
    },
    {
@@ -38523,8 +38358,8 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 2,
     "prs_opened": 15,
-    "reviews_given": 28,
-    "merges_done": 19,
+    "reviews_given": 21,
+    "merges_done": 18,
     "issues_opened": 7,
     "labels_applied": 7,
     "last_active": "2026-12-30 12:23:15+00:00"
@@ -38533,9 +38368,9 @@
     "team": "hiero-local-node-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
-    "prs_opened": 9,
-    "reviews_given": 23,
-    "merges_done": 4,
+    "prs_opened": 7,
+    "reviews_given": 21,
+    "merges_done": 3,
     "issues_opened": 1,
     "labels_applied": 0,
     "last_active": "2026-12-20 04:58:07+00:00"
@@ -38564,17 +38399,6 @@
    },
    {
     "team": "hiero-local-node-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 12:00:28+00:00"
-   },
-   {
-    "team": "hiero-local-node-committers",
     "repo": "hiero-ledger/hiero-cryptography",
     "members_active": 1,
     "prs_opened": 0,
@@ -38599,11 +38423,11 @@
     "team": "hiero-local-node-maintainers",
     "repo": "hiero-ledger/solo",
     "members_active": 1,
-    "prs_opened": 15,
+    "prs_opened": 13,
     "reviews_given": 31,
     "merges_done": 0,
-    "issues_opened": 12,
-    "labels_applied": 25,
+    "issues_opened": 11,
+    "labels_applied": 23,
     "last_active": "2026-12-23 10:45:56+00:00"
    },
    {
@@ -38611,30 +38435,19 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 1,
     "prs_opened": 15,
-    "reviews_given": 28,
-    "merges_done": 19,
+    "reviews_given": 21,
+    "merges_done": 18,
     "issues_opened": 6,
     "labels_applied": 7,
     "last_active": "2026-12-30 12:23:15+00:00"
    },
    {
-    "team": "hiero-local-node-maintainers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 12:00:28+00:00"
-   },
-   {
     "team": "hiero-mirror-node-committers",
     "repo": "hiero-ledger/hiero-mirror-node",
     "members_active": 9,
-    "prs_opened": 93,
-    "reviews_given": 529,
-    "merges_done": 126,
+    "prs_opened": 91,
+    "reviews_given": 508,
+    "merges_done": 120,
     "issues_opened": 27,
     "labels_applied": 85,
     "last_active": "2026-12-31 16:04:30+00:00"
@@ -38644,7 +38457,7 @@
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
     "prs_opened": 0,
-    "reviews_given": 4,
+    "reviews_given": 3,
     "merges_done": 0,
     "issues_opened": 1,
     "labels_applied": 3,
@@ -38688,8 +38501,8 @@
     "repo": "hiero-ledger/hiero-mirror-node-explorer",
     "members_active": 3,
     "prs_opened": 51,
-    "reviews_given": 115,
-    "merges_done": 105,
+    "reviews_given": 114,
+    "merges_done": 104,
     "issues_opened": 4,
     "labels_applied": 5,
     "last_active": "2026-12-31 16:23:50+00:00"
@@ -38699,8 +38512,8 @@
     "repo": "hiero-ledger/hiero-mirror-node",
     "members_active": 1,
     "prs_opened": 6,
-    "reviews_given": 152,
-    "merges_done": 76,
+    "reviews_given": 136,
+    "merges_done": 70,
     "issues_opened": 3,
     "labels_applied": 30,
     "last_active": "2026-12-29 15:35:40+00:00"
@@ -38732,8 +38545,8 @@
     "repo": "hiero-ledger/hiero-mirror-node-explorer",
     "members_active": 2,
     "prs_opened": 51,
-    "reviews_given": 114,
-    "merges_done": 105,
+    "reviews_given": 113,
+    "merges_done": 104,
     "issues_opened": 4,
     "labels_applied": 5,
     "last_active": "2026-12-31 16:23:50+00:00"
@@ -38743,8 +38556,8 @@
     "repo": "hiero-ledger/hiero-mirror-node",
     "members_active": 2,
     "prs_opened": 34,
-    "reviews_given": 216,
-    "merges_done": 103,
+    "reviews_given": 199,
+    "merges_done": 97,
     "issues_opened": 11,
     "labels_applied": 52,
     "last_active": "2026-12-29 15:35:40+00:00"
@@ -38754,7 +38567,7 @@
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
     "prs_opened": 0,
-    "reviews_given": 4,
+    "reviews_given": 3,
     "merges_done": 0,
     "issues_opened": 1,
     "labels_applied": 3,
@@ -38797,9 +38610,9 @@
     "team": "hiero-performance-engineers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 4,
-    "prs_opened": 5,
-    "reviews_given": 40,
-    "merges_done": 6,
+    "prs_opened": 3,
+    "reviews_given": 36,
+    "merges_done": 5,
     "issues_opened": 11,
     "labels_applied": 5,
     "last_active": "2026-12-23 04:49:59+00:00"
@@ -38885,10 +38698,10 @@
     "team": "hiero-protobufs-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 8,
-    "prs_opened": 72,
-    "reviews_given": 241,
-    "merges_done": 70,
-    "issues_opened": 17,
+    "prs_opened": 68,
+    "reviews_given": 204,
+    "merges_done": 67,
+    "issues_opened": 15,
     "labels_applied": 2,
     "last_active": "2026-12-22 20:54:45+00:00"
    },
@@ -38940,10 +38753,10 @@
     "team": "hiero-protobufs-maintainers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 3,
-    "prs_opened": 24,
-    "reviews_given": 70,
-    "merges_done": 21,
-    "issues_opened": 8,
+    "prs_opened": 21,
+    "reviews_given": 62,
+    "merges_done": 19,
+    "issues_opened": 6,
     "labels_applied": 1,
     "last_active": "2026-12-22 16:14:11+00:00"
    },
@@ -39015,17 +38828,6 @@
    },
    {
     "team": "hiero-sdk-go-committers",
-    "repo": "hiero-ledger/solo",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-07 12:13:29+00:00"
-   },
-   {
-    "team": "hiero-sdk-go-committers",
     "repo": "hiero-ledger/governance",
     "members_active": 1,
     "prs_opened": 2,
@@ -39034,6 +38836,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-29 10:23:33+00:00"
+   },
+   {
+    "team": "hiero-sdk-go-committers",
+    "repo": "hiero-ledger/solo",
+    "members_active": 1,
+    "prs_opened": 2,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-07 12:13:29+00:00"
    },
    {
     "team": "hiero-sdk-go-maintainers",
@@ -39045,17 +38858,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-18 08:46:25+00:00"
-   },
-   {
-    "team": "hiero-sdk-go-maintainers",
-    "repo": "hiero-ledger/hiero-hederium",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 15:52:46+00:00"
    },
    {
     "team": "hiero-sdk-good-first-issue-support",
@@ -39073,7 +38875,7 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 3,
     "prs_opened": 1,
-    "reviews_given": 22,
+    "reviews_given": 21,
     "merges_done": 10,
     "issues_opened": 1,
     "labels_applied": 5,
@@ -39158,17 +38960,6 @@
    },
    {
     "team": "hiero-sdk-java-committers",
-    "repo": "hiero-ledger/solo",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-07 12:13:29+00:00"
-   },
-   {
-    "team": "hiero-sdk-java-committers",
     "repo": "hiero-ledger/governance",
     "members_active": 1,
     "prs_opened": 2,
@@ -39179,12 +38970,23 @@
     "last_active": "2026-12-29 10:23:33+00:00"
    },
    {
+    "team": "hiero-sdk-java-committers",
+    "repo": "hiero-ledger/solo",
+    "members_active": 1,
+    "prs_opened": 2,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-07 12:13:29+00:00"
+   },
+   {
     "team": "hiero-sdk-java-maintainers",
     "repo": "hiero-ledger/hiero-sdk-java",
     "members_active": 1,
     "prs_opened": 0,
     "reviews_given": 23,
-    "merges_done": 19,
+    "merges_done": 18,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-22 12:08:34+00:00"
@@ -39205,8 +39007,8 @@
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 2,
     "prs_opened": 3,
-    "reviews_given": 51,
-    "merges_done": 49,
+    "reviews_given": 48,
+    "merges_done": 46,
     "issues_opened": 15,
     "labels_applied": 22,
     "last_active": "2026-12-29 11:45:57+00:00"
@@ -39227,7 +39029,7 @@
     "repo": "hiero-ledger/solo",
     "members_active": 2,
     "prs_opened": 2,
-    "reviews_given": 31,
+    "reviews_given": 29,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -39265,17 +39067,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-16 14:33:56+00:00"
-   },
-   {
-    "team": "hiero-sdk-js-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 08:24:23+00:00"
    },
    {
     "team": "hiero-sdk-js-committers",
@@ -39315,8 +39106,8 @@
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 2,
     "prs_opened": 3,
-    "reviews_given": 51,
-    "merges_done": 49,
+    "reviews_given": 48,
+    "merges_done": 46,
     "issues_opened": 15,
     "labels_applied": 22,
     "last_active": "2026-12-29 11:45:57+00:00"
@@ -39337,7 +39128,7 @@
     "repo": "hiero-ledger/solo",
     "members_active": 2,
     "prs_opened": 2,
-    "reviews_given": 31,
+    "reviews_given": 29,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -39378,17 +39169,6 @@
    },
    {
     "team": "hiero-sdk-js-maintainers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 08:24:23+00:00"
-   },
-   {
-    "team": "hiero-sdk-js-maintainers",
     "repo": "hiero-ledger/governance",
     "members_active": 1,
     "prs_opened": 2,
@@ -39415,7 +39195,7 @@
     "members_active": 4,
     "prs_opened": 1,
     "reviews_given": 48,
-    "merges_done": 8,
+    "merges_done": 7,
     "issues_opened": 1,
     "labels_applied": 11,
     "last_active": "2026-12-30 13:48:01+00:00"
@@ -39425,8 +39205,8 @@
     "repo": "hiero-ledger/hiero-enterprise-java",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 37,
-    "merges_done": 24,
+    "reviews_given": 32,
+    "merges_done": 20,
     "issues_opened": 0,
     "labels_applied": 3,
     "last_active": "2026-12-30 13:49:24+00:00"
@@ -39445,24 +39225,13 @@
    {
     "team": "hiero-sdk-python-committers",
     "repo": "hiero-ledger/hiero-sdk-go",
-    "members_active": 3,
-    "prs_opened": 1,
+    "members_active": 2,
+    "prs_opened": 0,
     "reviews_given": 14,
     "merges_done": 7,
     "issues_opened": 1,
     "labels_applied": 0,
     "last_active": "2026-12-18 08:46:25+00:00"
-   },
-   {
-    "team": "hiero-sdk-python-committers",
-    "repo": "hiero-ledger/hiero-hederium",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 15:52:46+00:00"
    },
    {
     "team": "hiero-sdk-python-committers",
@@ -39480,8 +39249,8 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 5,
     "prs_opened": 3,
-    "reviews_given": 71,
-    "merges_done": 24,
+    "reviews_given": 70,
+    "merges_done": 23,
     "issues_opened": 2,
     "labels_applied": 16,
     "last_active": "2026-12-31 15:45:46+00:00"
@@ -39502,8 +39271,8 @@
     "repo": "hiero-ledger/hiero-enterprise-java",
     "members_active": 2,
     "prs_opened": 0,
-    "reviews_given": 38,
-    "merges_done": 25,
+    "reviews_given": 33,
+    "merges_done": 21,
     "issues_opened": 0,
     "labels_applied": 3,
     "last_active": "2026-12-30 13:49:24+00:00"
@@ -39511,8 +39280,8 @@
    {
     "team": "hiero-sdk-python-maintainers",
     "repo": "hiero-ledger/hiero-sdk-go",
-    "members_active": 2,
-    "prs_opened": 2,
+    "members_active": 1,
+    "prs_opened": 1,
     "reviews_given": 1,
     "merges_done": 0,
     "issues_opened": 1,
@@ -39534,23 +39303,12 @@
     "team": "hiero-sdk-python-maintainers",
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 1,
-    "prs_opened": 2,
+    "prs_opened": 1,
     "reviews_given": 0,
     "merges_done": 0,
-    "issues_opened": 1,
+    "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-04 12:19:24+00:00"
-   },
-   {
-    "team": "hiero-sdk-python-triage",
-    "repo": "hiero-ledger/hiero-enterprise-java",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 37,
-    "merges_done": 24,
-    "issues_opened": 0,
-    "labels_applied": 3,
-    "last_active": "2026-12-30 13:49:24+00:00"
    },
    {
     "team": "hiero-sdk-python-triage",
@@ -39558,10 +39316,21 @@
     "members_active": 2,
     "prs_opened": 1,
     "reviews_given": 39,
-    "merges_done": 8,
+    "merges_done": 7,
     "issues_opened": 1,
     "labels_applied": 11,
     "last_active": "2026-12-30 13:48:01+00:00"
+   },
+   {
+    "team": "hiero-sdk-python-triage",
+    "repo": "hiero-ledger/hiero-enterprise-java",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 32,
+    "merges_done": 20,
+    "issues_opened": 0,
+    "labels_applied": 3,
+    "last_active": "2026-12-30 13:49:24+00:00"
    },
    {
     "team": "hiero-sdk-python-triage",
@@ -39573,17 +39342,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-26 10:12:36+00:00"
-   },
-   {
-    "team": "hiero-sdk-python-triage",
-    "repo": "hiero-ledger/hiero-sdk-go",
-    "members_active": 1,
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-01 20:55:49+00:00"
    },
    {
     "team": "hiero-sdk-python-triage",
@@ -39642,17 +39400,6 @@
    },
    {
     "team": "hiero-sdk-swift-maintainers",
-    "repo": "hiero-ledger/solo",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-07 12:13:29+00:00"
-   },
-   {
-    "team": "hiero-sdk-swift-maintainers",
     "repo": "hiero-ledger/governance",
     "members_active": 1,
     "prs_opened": 2,
@@ -39663,12 +39410,23 @@
     "last_active": "2026-12-29 10:23:33+00:00"
    },
    {
+    "team": "hiero-sdk-swift-maintainers",
+    "repo": "hiero-ledger/solo",
+    "members_active": 1,
+    "prs_opened": 2,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-07 12:13:29+00:00"
+   },
+   {
     "team": "hiero-sdk-tck-committers",
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 2,
     "prs_opened": 3,
-    "reviews_given": 51,
-    "merges_done": 49,
+    "reviews_given": 48,
+    "merges_done": 46,
     "issues_opened": 15,
     "labels_applied": 22,
     "last_active": "2026-12-29 11:45:57+00:00"
@@ -39689,7 +39447,7 @@
     "repo": "hiero-ledger/solo",
     "members_active": 2,
     "prs_opened": 2,
-    "reviews_given": 31,
+    "reviews_given": 29,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -39727,17 +39485,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-16 14:33:56+00:00"
-   },
-   {
-    "team": "hiero-sdk-tck-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 08:24:23+00:00"
    },
    {
     "team": "hiero-sdk-tck-committers",
@@ -39766,8 +39513,8 @@
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 2,
     "prs_opened": 3,
-    "reviews_given": 51,
-    "merges_done": 49,
+    "reviews_given": 48,
+    "merges_done": 46,
     "issues_opened": 15,
     "labels_applied": 22,
     "last_active": "2026-12-29 11:45:57+00:00"
@@ -39788,7 +39535,7 @@
     "repo": "hiero-ledger/solo",
     "members_active": 2,
     "prs_opened": 2,
-    "reviews_given": 31,
+    "reviews_given": 29,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -39826,17 +39573,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-16 14:33:56+00:00"
-   },
-   {
-    "team": "hiero-sdk-tck-maintainers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 08:24:23+00:00"
    },
    {
     "team": "hiero-sdk-tck-maintainers",
@@ -39877,7 +39613,7 @@
     "members_active": 2,
     "prs_opened": 1,
     "reviews_given": 26,
-    "merges_done": 19,
+    "merges_done": 18,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-29 11:46:08+00:00"
@@ -39909,7 +39645,7 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 2,
     "prs_opened": 0,
-    "reviews_given": 6,
+    "reviews_given": 5,
     "merges_done": 2,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -39950,17 +39686,6 @@
    },
    {
     "team": "hiero-sdk-triage",
-    "repo": "hiero-ledger/solo",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-07 12:13:29+00:00"
-   },
-   {
-    "team": "hiero-sdk-triage",
     "repo": "hiero-ledger/hiero-enterprise-java",
     "members_active": 1,
     "prs_opened": 0,
@@ -39972,14 +39697,14 @@
    },
    {
     "team": "hiero-sdk-triage",
-    "repo": "hiero-ledger/hiero-hederium",
+    "repo": "hiero-ledger/solo",
     "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 1,
+    "prs_opened": 2,
+    "reviews_given": 0,
+    "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
-    "last_active": "2026-12-02 15:52:46+00:00"
+    "last_active": "2026-12-07 12:13:29+00:00"
    },
    {
     "team": "hiero-solo-action-committers",
@@ -40096,8 +39821,8 @@
     "repo": "hiero-ledger/hiero-mirror-node",
     "members_active": 2,
     "prs_opened": 6,
-    "reviews_given": 152,
-    "merges_done": 76,
+    "reviews_given": 136,
+    "merges_done": 70,
     "issues_opened": 4,
     "labels_applied": 31,
     "last_active": "2026-12-29 15:35:40+00:00"
@@ -40106,7 +39831,7 @@
     "team": "hiero-triage",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 4,
-    "prs_opened": 2,
+    "prs_opened": 0,
     "reviews_given": 13,
     "merges_done": 0,
     "issues_opened": 2,
@@ -40130,7 +39855,7 @@
     "members_active": 2,
     "prs_opened": 1,
     "reviews_given": 11,
-    "merges_done": 3,
+    "merges_done": 2,
     "issues_opened": 1,
     "labels_applied": 0,
     "last_active": "2026-12-18 17:53:50+00:00"
@@ -40140,7 +39865,7 @@
     "repo": "hiero-ledger/hiero-improvement-proposals",
     "members_active": 3,
     "prs_opened": 3,
-    "reviews_given": 6,
+    "reviews_given": 5,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -40162,7 +39887,7 @@
     "repo": "hiero-ledger/hiero-json-rpc-relay",
     "members_active": 2,
     "prs_opened": 0,
-    "reviews_given": 2,
+    "reviews_given": 1,
     "merges_done": 0,
     "issues_opened": 3,
     "labels_applied": 0,
@@ -40173,7 +39898,7 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 1,
     "prs_opened": 0,
-    "reviews_given": 3,
+    "reviews_given": 2,
     "merges_done": 1,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -40216,10 +39941,10 @@
     "team": "hiero-website-committers",
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 2,
-    "prs_opened": 2,
+    "prs_opened": 1,
     "reviews_given": 0,
     "merges_done": 0,
-    "issues_opened": 16,
+    "issues_opened": 15,
     "labels_applied": 15,
     "last_active": "2026-12-11 07:19:08+00:00"
    },
@@ -40228,7 +39953,7 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 3,
     "prs_opened": 1,
-    "reviews_given": 19,
+    "reviews_given": 18,
     "merges_done": 9,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -40305,7 +40030,7 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 3,
     "prs_opened": 1,
-    "reviews_given": 19,
+    "reviews_given": 18,
     "merges_done": 9,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -40321,17 +40046,6 @@
     "issues_opened": 1,
     "labels_applied": 0,
     "last_active": "2026-12-07 19:35:16+00:00"
-   },
-   {
-    "team": "hiero-website-maintainers",
-    "repo": "hiero-ledger/hiero-sdk-js",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "last_active": "2026-12-04 12:19:24+00:00"
    },
    {
     "team": "hiero-website-maintainers",
@@ -40378,6 +40092,17 @@
     "last_active": "2026-12-10 17:23:20+00:00"
    },
    {
+    "team": "hiero-website-maintainers",
+    "repo": "hiero-ledger/hiero-sdk-js",
+    "members_active": 1,
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-04 12:19:24+00:00"
+   },
+   {
     "team": "hiero-website-triage",
     "repo": "hiero-ledger/governance",
     "members_active": 1,
@@ -40403,20 +40128,20 @@
     "team": "homebrew-tools-committers",
     "repo": "hiero-ledger/solo",
     "members_active": 1,
-    "prs_opened": 15,
+    "prs_opened": 13,
     "reviews_given": 31,
     "merges_done": 0,
-    "issues_opened": 12,
-    "labels_applied": 25,
+    "issues_opened": 11,
+    "labels_applied": 23,
     "last_active": "2026-12-23 10:45:56+00:00"
    },
    {
     "team": "homebrew-tools-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 3,
-    "prs_opened": 4,
-    "reviews_given": 31,
-    "merges_done": 5,
+    "prs_opened": 2,
+    "reviews_given": 28,
+    "merges_done": 4,
     "issues_opened": 4,
     "labels_applied": 5,
     "last_active": "2026-12-23 04:49:59+00:00"
@@ -40464,17 +40189,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-10 10:01:25+00:00"
-   },
-   {
-    "team": "homebrew-tools-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 12:00:28+00:00"
    },
    {
     "team": "homebrew-tools-committers",
@@ -40514,8 +40228,8 @@
     "repo": "hiero-ledger/solo",
     "members_active": 2,
     "prs_opened": 9,
-    "reviews_given": 77,
-    "merges_done": 52,
+    "reviews_given": 72,
+    "merges_done": 46,
     "issues_opened": 1,
     "labels_applied": 4,
     "last_active": "2026-12-29 08:33:00+00:00"
@@ -40524,9 +40238,9 @@
     "team": "homebrew-tools-maintainers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
-    "prs_opened": 4,
-    "reviews_given": 30,
-    "merges_done": 5,
+    "prs_opened": 2,
+    "reviews_given": 27,
+    "merges_done": 4,
     "issues_opened": 4,
     "labels_applied": 5,
     "last_active": "2026-12-23 04:49:59+00:00"
@@ -40552,17 +40266,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-23 10:41:21+00:00"
-   },
-   {
-    "team": "homebrew-tools-maintainers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 2,
-    "prs_opened": 3,
-    "reviews_given": 1,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "homebrew-tools-maintainers",
@@ -40596,6 +40299,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-08 22:44:03+00:00"
+   },
+   {
+    "team": "homebrew-tools-maintainers",
+    "repo": "hiero-ledger/solo-containers",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "homebrew-tools-maintainers",
@@ -40635,7 +40349,7 @@
     "repo": "hiero-ledger/heka-identity-platform",
     "members_active": 2,
     "prs_opened": 6,
-    "reviews_given": 12,
+    "reviews_given": 5,
     "merges_done": 10,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -40720,17 +40434,6 @@
    },
    {
     "team": "lf-staff",
-    "repo": "hiero-ledger/hiero",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 14:42:34+00:00"
-   },
-   {
-    "team": "lf-staff",
     "repo": "hiero-ledger/tsc",
     "members_active": 1,
     "prs_opened": 0,
@@ -40756,8 +40459,8 @@
     "repo": "hiero-ledger/hiero-mirror-node",
     "members_active": 1,
     "prs_opened": 6,
-    "reviews_given": 152,
-    "merges_done": 76,
+    "reviews_given": 136,
+    "merges_done": 70,
     "issues_opened": 3,
     "labels_applied": 30,
     "last_active": "2026-12-29 15:35:40+00:00"
@@ -40766,10 +40469,10 @@
     "team": "roadmap-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
-    "prs_opened": 14,
-    "reviews_given": 38,
+    "prs_opened": 12,
+    "reviews_given": 37,
     "merges_done": 12,
-    "issues_opened": 20,
+    "issues_opened": 18,
     "labels_applied": 4,
     "last_active": "2026-12-18 17:58:47+00:00"
    },
@@ -40800,8 +40503,8 @@
     "repo": "hiero-ledger/hiero-mirror-node",
     "members_active": 1,
     "prs_opened": 6,
-    "reviews_given": 152,
-    "merges_done": 76,
+    "reviews_given": 136,
+    "merges_done": 70,
     "issues_opened": 3,
     "labels_applied": 30,
     "last_active": "2026-12-29 15:35:40+00:00"
@@ -40843,10 +40546,10 @@
     "team": "roadmap-viewers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 12,
-    "prs_opened": 61,
-    "reviews_given": 278,
-    "merges_done": 52,
-    "issues_opened": 77,
+    "prs_opened": 57,
+    "reviews_given": 266,
+    "merges_done": 49,
+    "issues_opened": 76,
     "labels_applied": 79,
     "last_active": "2026-12-25 03:36:48+00:00"
    },
@@ -40855,8 +40558,8 @@
     "repo": "hiero-ledger/hiero-mirror-node",
     "members_active": 2,
     "prs_opened": 15,
-    "reviews_given": 229,
-    "merges_done": 81,
+    "reviews_given": 213,
+    "merges_done": 75,
     "issues_opened": 4,
     "labels_applied": 30,
     "last_active": "2026-12-29 15:35:40+00:00"
@@ -40865,11 +40568,11 @@
     "team": "roadmap-viewers",
     "repo": "hiero-ledger/solo",
     "members_active": 5,
-    "prs_opened": 24,
-    "reviews_given": 109,
-    "merges_done": 52,
-    "issues_opened": 14,
-    "labels_applied": 31,
+    "prs_opened": 22,
+    "reviews_given": 104,
+    "merges_done": 46,
+    "issues_opened": 13,
+    "labels_applied": 29,
     "last_active": "2026-12-29 08:33:00+00:00"
    },
    {
@@ -40885,17 +40588,6 @@
    },
    {
     "team": "roadmap-viewers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 3,
-    "prs_opened": 3,
-    "reviews_given": 4,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
-   },
-   {
-    "team": "roadmap-viewers",
     "repo": "hiero-ledger/solo-charts",
     "members_active": 1,
     "prs_opened": 0,
@@ -40904,6 +40596,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-23 10:41:21+00:00"
+   },
+   {
+    "team": "roadmap-viewers",
+    "repo": "hiero-ledger/solo-containers",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "roadmap-viewers",
@@ -41020,7 +40723,7 @@
     "repo": "hiero-ledger/solo",
     "members_active": 1,
     "prs_opened": 2,
-    "reviews_given": 1,
+    "reviews_given": 0,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -41039,17 +40742,6 @@
    },
    {
     "team": "security-maintainers",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 4,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "last_active": "2026-12-17 16:26:54+00:00"
-   },
-   {
-    "team": "security-maintainers",
     "repo": "hiero-ledger/hiero-mirror-node-explorer",
     "members_active": 1,
     "prs_opened": 3,
@@ -41058,6 +40750,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-22 03:22:44+00:00"
+   },
+   {
+    "team": "security-maintainers",
+    "repo": "hiero-ledger/hiero-consensus-node",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 4,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "last_active": "2026-12-17 16:26:54+00:00"
    },
    {
     "team": "security-maintainers",
@@ -41094,17 +40797,6 @@
    },
    {
     "team": "solo-admins",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 4,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "last_active": "2026-12-17 16:26:54+00:00"
-   },
-   {
-    "team": "solo-admins",
     "repo": "hiero-ledger/hiero-mirror-node-explorer",
     "members_active": 1,
     "prs_opened": 3,
@@ -41124,6 +40816,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-17 10:29:31+00:00"
+   },
+   {
+    "team": "solo-admins",
+    "repo": "hiero-ledger/hiero-consensus-node",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 4,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "last_active": "2026-12-17 16:26:54+00:00"
    },
    {
     "team": "solo-admins",
@@ -41170,25 +40873,14 @@
     "last_active": "2026-12-30 05:53:10+00:00"
    },
    {
-    "team": "solo-admins",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 10:46:21+00:00"
-   },
-   {
     "team": "solo-build-actions-committers",
     "repo": "hiero-ledger/solo",
     "members_active": 5,
-    "prs_opened": 26,
-    "reviews_given": 139,
-    "merges_done": 52,
-    "issues_opened": 13,
-    "labels_applied": 29,
+    "prs_opened": 24,
+    "reviews_given": 132,
+    "merges_done": 46,
+    "issues_opened": 12,
+    "labels_applied": 27,
     "last_active": "2026-12-29 08:33:00+00:00"
    },
    {
@@ -41196,8 +40888,8 @@
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 2,
     "prs_opened": 3,
-    "reviews_given": 51,
-    "merges_done": 49,
+    "reviews_given": 48,
+    "merges_done": 46,
     "issues_opened": 15,
     "labels_applied": 22,
     "last_active": "2026-12-29 11:45:57+00:00"
@@ -41215,17 +40907,6 @@
    },
    {
     "team": "solo-build-actions-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 4,
-    "prs_opened": 3,
-    "reviews_given": 7,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
-   },
-   {
-    "team": "solo-build-actions-committers",
     "repo": "hiero-ledger/hiero-sdk-go",
     "members_active": 1,
     "prs_opened": 1,
@@ -41239,7 +40920,7 @@
     "team": "solo-build-actions-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
-    "prs_opened": 2,
+    "prs_opened": 0,
     "reviews_given": 7,
     "merges_done": 0,
     "issues_opened": 1,
@@ -41278,6 +40959,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-29 11:46:08+00:00"
+   },
+   {
+    "team": "solo-build-actions-committers",
+    "repo": "hiero-ledger/solo-containers",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-build-actions-committers",
@@ -41339,8 +41031,8 @@
     "repo": "hiero-ledger/solo",
     "members_active": 2,
     "prs_opened": 9,
-    "reviews_given": 77,
-    "merges_done": 52,
+    "reviews_given": 72,
+    "merges_done": 46,
     "issues_opened": 1,
     "labels_applied": 4,
     "last_active": "2026-12-29 08:33:00+00:00"
@@ -41358,9 +41050,20 @@
    },
    {
     "team": "solo-build-actions-maintainers",
+    "repo": "hiero-ledger/hiero-mirror-node-explorer",
+    "members_active": 1,
+    "prs_opened": 3,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-22 03:22:44+00:00"
+   },
+   {
+    "team": "solo-build-actions-maintainers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 1,
-    "prs_opened": 2,
+    "prs_opened": 0,
     "reviews_given": 4,
     "merges_done": 0,
     "issues_opened": 1,
@@ -41370,24 +41073,13 @@
    {
     "team": "solo-build-actions-maintainers",
     "repo": "hiero-ledger/solo-containers",
-    "members_active": 2,
-    "prs_opened": 3,
-    "reviews_given": 1,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
-   },
-   {
-    "team": "solo-build-actions-maintainers",
-    "repo": "hiero-ledger/hiero-mirror-node-explorer",
     "members_active": 1,
-    "prs_opened": 3,
+    "prs_opened": 0,
     "reviews_given": 0,
     "merges_done": 3,
     "issues_opened": 0,
     "labels_applied": 0,
-    "last_active": "2026-12-22 03:22:44+00:00"
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-build-actions-maintainers",
@@ -41427,8 +41119,8 @@
     "repo": "hiero-ledger/solo",
     "members_active": 4,
     "prs_opened": 11,
-    "reviews_given": 108,
-    "merges_done": 52,
+    "reviews_given": 101,
+    "merges_done": 46,
     "issues_opened": 1,
     "labels_applied": 4,
     "last_active": "2026-12-29 08:33:00+00:00"
@@ -41438,8 +41130,8 @@
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 2,
     "prs_opened": 3,
-    "reviews_given": 51,
-    "merges_done": 49,
+    "reviews_given": 48,
+    "merges_done": 46,
     "issues_opened": 15,
     "labels_applied": 22,
     "last_active": "2026-12-29 11:45:57+00:00"
@@ -41470,23 +41162,12 @@
     "team": "solo-charts-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
-    "prs_opened": 2,
+    "prs_opened": 0,
     "reviews_given": 7,
     "merges_done": 0,
     "issues_opened": 1,
     "labels_applied": 0,
     "last_active": "2026-12-17 16:26:54+00:00"
-   },
-   {
-    "team": "solo-charts-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 3,
-    "prs_opened": 3,
-    "reviews_given": 4,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-charts-committers",
@@ -41520,6 +41201,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-29 11:46:08+00:00"
+   },
+   {
+    "team": "solo-charts-committers",
+    "repo": "hiero-ledger/solo-containers",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-charts-committers",
@@ -41580,23 +41272,12 @@
     "team": "solo-charts-maintainers",
     "repo": "hiero-ledger/solo",
     "members_active": 3,
-    "prs_opened": 24,
-    "reviews_given": 108,
-    "merges_done": 52,
-    "issues_opened": 13,
-    "labels_applied": 29,
+    "prs_opened": 22,
+    "reviews_given": 103,
+    "merges_done": 46,
+    "issues_opened": 12,
+    "labels_applied": 27,
     "last_active": "2026-12-29 08:33:00+00:00"
-   },
-   {
-    "team": "solo-charts-maintainers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 3,
-    "prs_opened": 3,
-    "reviews_given": 4,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-charts-maintainers",
@@ -41611,17 +41292,6 @@
    },
    {
     "team": "solo-charts-maintainers",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 4,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "last_active": "2026-12-17 16:26:54+00:00"
-   },
-   {
-    "team": "solo-charts-maintainers",
     "repo": "hiero-ledger/hiero-mirror-node-explorer",
     "members_active": 1,
     "prs_opened": 3,
@@ -41630,6 +41300,28 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-22 03:22:44+00:00"
+   },
+   {
+    "team": "solo-charts-maintainers",
+    "repo": "hiero-ledger/hiero-consensus-node",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 4,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "last_active": "2026-12-17 16:26:54+00:00"
+   },
+   {
+    "team": "solo-charts-maintainers",
+    "repo": "hiero-ledger/solo-containers",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-charts-maintainers",
@@ -41668,11 +41360,11 @@
     "team": "solo-committers",
     "repo": "hiero-ledger/solo",
     "members_active": 6,
-    "prs_opened": 26,
-    "reviews_given": 140,
-    "merges_done": 52,
-    "issues_opened": 13,
-    "labels_applied": 29,
+    "prs_opened": 24,
+    "reviews_given": 133,
+    "merges_done": 46,
+    "issues_opened": 12,
+    "labels_applied": 27,
     "last_active": "2026-12-29 08:33:00+00:00"
    },
    {
@@ -41680,8 +41372,8 @@
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 2,
     "prs_opened": 3,
-    "reviews_given": 51,
-    "merges_done": 49,
+    "reviews_given": 48,
+    "merges_done": 46,
     "issues_opened": 15,
     "labels_applied": 22,
     "last_active": "2026-12-29 11:45:57+00:00"
@@ -41712,23 +41404,12 @@
     "team": "solo-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 3,
-    "prs_opened": 3,
-    "reviews_given": 9,
+    "prs_opened": 1,
+    "reviews_given": 8,
     "merges_done": 1,
     "issues_opened": 8,
     "labels_applied": 0,
     "last_active": "2026-12-23 04:30:18+00:00"
-   },
-   {
-    "team": "solo-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 4,
-    "prs_opened": 3,
-    "reviews_given": 7,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-committers",
@@ -41773,6 +41454,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-29 11:46:08+00:00"
+   },
+   {
+    "team": "solo-committers",
+    "repo": "hiero-ledger/solo-containers",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-committers",
@@ -41834,8 +41526,8 @@
     "repo": "hiero-ledger/solo",
     "members_active": 4,
     "prs_opened": 11,
-    "reviews_given": 108,
-    "merges_done": 52,
+    "reviews_given": 101,
+    "merges_done": 46,
     "issues_opened": 1,
     "labels_applied": 4,
     "last_active": "2026-12-29 08:33:00+00:00"
@@ -41845,8 +41537,8 @@
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 2,
     "prs_opened": 3,
-    "reviews_given": 51,
-    "merges_done": 49,
+    "reviews_given": 48,
+    "merges_done": 46,
     "issues_opened": 15,
     "labels_applied": 22,
     "last_active": "2026-12-29 11:45:57+00:00"
@@ -41877,23 +41569,12 @@
     "team": "solo-containers-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
-    "prs_opened": 2,
+    "prs_opened": 0,
     "reviews_given": 7,
     "merges_done": 0,
     "issues_opened": 1,
     "labels_applied": 0,
     "last_active": "2026-12-17 16:26:54+00:00"
-   },
-   {
-    "team": "solo-containers-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 3,
-    "prs_opened": 3,
-    "reviews_given": 4,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-containers-committers",
@@ -41927,6 +41608,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-29 11:46:08+00:00"
+   },
+   {
+    "team": "solo-containers-committers",
+    "repo": "hiero-ledger/solo-containers",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-containers-committers",
@@ -41987,23 +41679,12 @@
     "team": "solo-containers-maintainers",
     "repo": "hiero-ledger/solo",
     "members_active": 3,
-    "prs_opened": 24,
-    "reviews_given": 108,
-    "merges_done": 52,
-    "issues_opened": 13,
-    "labels_applied": 29,
+    "prs_opened": 22,
+    "reviews_given": 103,
+    "merges_done": 46,
+    "issues_opened": 12,
+    "labels_applied": 27,
     "last_active": "2026-12-29 08:33:00+00:00"
-   },
-   {
-    "team": "solo-containers-maintainers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 3,
-    "prs_opened": 3,
-    "reviews_given": 4,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-containers-maintainers",
@@ -42018,17 +41699,6 @@
    },
    {
     "team": "solo-containers-maintainers",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 4,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "last_active": "2026-12-17 16:26:54+00:00"
-   },
-   {
-    "team": "solo-containers-maintainers",
     "repo": "hiero-ledger/hiero-mirror-node-explorer",
     "members_active": 1,
     "prs_opened": 3,
@@ -42037,6 +41707,28 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-22 03:22:44+00:00"
+   },
+   {
+    "team": "solo-containers-maintainers",
+    "repo": "hiero-ledger/hiero-consensus-node",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 4,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "last_active": "2026-12-17 16:26:54+00:00"
+   },
+   {
+    "team": "solo-containers-maintainers",
+    "repo": "hiero-ledger/solo-containers",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-containers-maintainers",
@@ -42073,17 +41765,6 @@
    },
    {
     "team": "solo-docs-admins",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 4,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "last_active": "2026-12-17 16:26:54+00:00"
-   },
-   {
-    "team": "solo-docs-admins",
     "repo": "hiero-ledger/hiero-mirror-node-explorer",
     "members_active": 1,
     "prs_opened": 3,
@@ -42092,6 +41773,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-22 03:22:44+00:00"
+   },
+   {
+    "team": "solo-docs-admins",
+    "repo": "hiero-ledger/hiero-consensus-node",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 4,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "last_active": "2026-12-17 16:26:54+00:00"
    },
    {
     "team": "solo-docs-admins",
@@ -42138,23 +41830,12 @@
     "last_active": "2026-12-30 05:53:10+00:00"
    },
    {
-    "team": "solo-docs-admins",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 10:46:21+00:00"
-   },
-   {
     "team": "solo-docs-committers",
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 2,
     "prs_opened": 3,
-    "reviews_given": 51,
-    "merges_done": 49,
+    "reviews_given": 48,
+    "merges_done": 46,
     "issues_opened": 15,
     "labels_applied": 22,
     "last_active": "2026-12-29 11:45:57+00:00"
@@ -42175,7 +41856,7 @@
     "repo": "hiero-ledger/solo",
     "members_active": 3,
     "prs_opened": 3,
-    "reviews_given": 35,
+    "reviews_given": 33,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -42207,7 +41888,7 @@
     "team": "solo-docs-committers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 2,
-    "prs_opened": 2,
+    "prs_opened": 0,
     "reviews_given": 7,
     "merges_done": 0,
     "issues_opened": 1,
@@ -42246,17 +41927,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-29 11:46:08+00:00"
-   },
-   {
-    "team": "solo-docs-committers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 2,
-    "prs_opened": 0,
-    "reviews_given": 4,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 10:46:21+00:00"
    },
    {
     "team": "solo-docs-committers",
@@ -42317,11 +41987,11 @@
     "team": "solo-docs-maintainers",
     "repo": "hiero-ledger/solo",
     "members_active": 3,
-    "prs_opened": 24,
-    "reviews_given": 108,
-    "merges_done": 52,
-    "issues_opened": 13,
-    "labels_applied": 29,
+    "prs_opened": 22,
+    "reviews_given": 103,
+    "merges_done": 46,
+    "issues_opened": 12,
+    "labels_applied": 27,
     "last_active": "2026-12-29 08:33:00+00:00"
    },
    {
@@ -42337,17 +42007,6 @@
    },
    {
     "team": "solo-docs-maintainers",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 3,
-    "prs_opened": 3,
-    "reviews_given": 4,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
-   },
-   {
-    "team": "solo-docs-maintainers",
     "repo": "hiero-ledger/solo-charts",
     "members_active": 1,
     "prs_opened": 0,
@@ -42356,17 +42015,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-23 10:41:21+00:00"
-   },
-   {
-    "team": "solo-docs-maintainers",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 1,
-    "prs_opened": 2,
-    "reviews_given": 4,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "last_active": "2026-12-17 16:26:54+00:00"
    },
    {
     "team": "solo-docs-maintainers",
@@ -42381,6 +42029,17 @@
    },
    {
     "team": "solo-docs-maintainers",
+    "repo": "hiero-ledger/hiero-consensus-node",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 4,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "last_active": "2026-12-17 16:26:54+00:00"
+   },
+   {
+    "team": "solo-docs-maintainers",
     "repo": "hiero-ledger/hiero-improvement-proposals",
     "members_active": 1,
     "prs_opened": 0,
@@ -42389,6 +42048,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-30 15:30:28+00:00"
+   },
+   {
+    "team": "solo-docs-maintainers",
+    "repo": "hiero-ledger/solo-containers",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-docs-maintainers",
@@ -42427,11 +42097,11 @@
     "team": "solo-internal-contributors",
     "repo": "hiero-ledger/solo",
     "members_active": 6,
-    "prs_opened": 26,
-    "reviews_given": 140,
-    "merges_done": 52,
-    "issues_opened": 13,
-    "labels_applied": 29,
+    "prs_opened": 24,
+    "reviews_given": 133,
+    "merges_done": 46,
+    "issues_opened": 12,
+    "labels_applied": 27,
     "last_active": "2026-12-29 08:33:00+00:00"
    },
    {
@@ -42439,8 +42109,8 @@
     "repo": "hiero-ledger/hiero-sdk-js",
     "members_active": 2,
     "prs_opened": 3,
-    "reviews_given": 51,
-    "merges_done": 49,
+    "reviews_given": 48,
+    "merges_done": 46,
     "issues_opened": 15,
     "labels_applied": 22,
     "last_active": "2026-12-29 11:45:57+00:00"
@@ -42471,23 +42141,12 @@
     "team": "solo-internal-contributors",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 3,
-    "prs_opened": 3,
-    "reviews_given": 9,
+    "prs_opened": 1,
+    "reviews_given": 8,
     "merges_done": 1,
     "issues_opened": 8,
     "labels_applied": 0,
     "last_active": "2026-12-23 04:30:18+00:00"
-   },
-   {
-    "team": "solo-internal-contributors",
-    "repo": "hiero-ledger/solo-containers",
-    "members_active": 4,
-    "prs_opened": 3,
-    "reviews_given": 7,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-internal-contributors",
@@ -42532,6 +42191,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-29 11:46:08+00:00"
+   },
+   {
+    "team": "solo-internal-contributors",
+    "repo": "hiero-ledger/solo-containers",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-internal-contributors",
@@ -42593,8 +42263,8 @@
     "repo": "hiero-ledger/solo",
     "members_active": 3,
     "prs_opened": 9,
-    "reviews_given": 78,
-    "merges_done": 52,
+    "reviews_given": 73,
+    "merges_done": 46,
     "issues_opened": 1,
     "labels_applied": 4,
     "last_active": "2026-12-29 08:33:00+00:00"
@@ -42612,9 +42282,20 @@
    },
    {
     "team": "solo-maintainers",
+    "repo": "hiero-ledger/hiero-mirror-node-explorer",
+    "members_active": 1,
+    "prs_opened": 3,
+    "reviews_given": 0,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-22 03:22:44+00:00"
+   },
+   {
+    "team": "solo-maintainers",
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 1,
-    "prs_opened": 2,
+    "prs_opened": 0,
     "reviews_given": 4,
     "merges_done": 0,
     "issues_opened": 1,
@@ -42624,24 +42305,13 @@
    {
     "team": "solo-maintainers",
     "repo": "hiero-ledger/solo-containers",
-    "members_active": 2,
-    "prs_opened": 3,
-    "reviews_given": 1,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-03 14:31:23+00:00"
-   },
-   {
-    "team": "solo-maintainers",
-    "repo": "hiero-ledger/hiero-mirror-node-explorer",
     "members_active": 1,
-    "prs_opened": 3,
+    "prs_opened": 0,
     "reviews_given": 0,
     "merges_done": 3,
     "issues_opened": 0,
     "labels_applied": 0,
-    "last_active": "2026-12-22 03:22:44+00:00"
+    "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
     "team": "solo-maintainers",
@@ -42689,17 +42359,6 @@
    },
    {
     "team": "tsc",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "members_active": 2,
-    "prs_opened": 0,
-    "reviews_given": 2,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-10 17:23:20+00:00"
-   },
-   {
-    "team": "tsc",
     "repo": "hiero-ledger/governance",
     "members_active": 1,
     "prs_opened": 0,
@@ -42708,6 +42367,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-10 10:01:25+00:00"
+   },
+   {
+    "team": "tsc",
+    "repo": "hiero-ledger/hiero-consensus-node",
+    "members_active": 1,
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-10 17:23:20+00:00"
    },
    {
     "team": "tsc",
@@ -42755,17 +42425,6 @@
    },
    {
     "team": "tsc-eligibility-check-admins",
-    "repo": "hiero-ledger/hiero",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 14:42:34+00:00"
-   },
-   {
-    "team": "tsc-eligibility-check-admins",
     "repo": "hiero-ledger/tsc",
     "members_active": 1,
     "prs_opened": 0,
@@ -42807,17 +42466,6 @@
     "issues_opened": 1,
     "labels_applied": 1,
     "last_active": "2026-12-17 19:54:54+00:00"
-   },
-   {
-    "team": "tsc-eligibility-check-committers",
-    "repo": "hiero-ledger/hiero",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 14:42:34+00:00"
    },
    {
     "team": "tsc-eligibility-check-committers",
@@ -42873,17 +42521,6 @@
     "issues_opened": 1,
     "labels_applied": 1,
     "last_active": "2026-12-17 19:54:54+00:00"
-   },
-   {
-    "team": "tsc-eligibility-check-maintainers",
-    "repo": "hiero-ledger/hiero",
-    "members_active": 1,
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 14:42:34+00:00"
    },
    {
     "team": "tsc-eligibility-check-maintainers",
@@ -42947,10 +42584,10 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 3,
     "prs_opened": 41,
-    "reviews_given": 1103,
-    "merges_done": 340,
-    "issues_opened": 304,
-    "labels_applied": 787,
+    "reviews_given": 1083,
+    "merges_done": 334,
+    "issues_opened": 296,
+    "labels_applied": 772,
     "last_active": "2026-12-28 11:17:37+00:00"
    },
    {
@@ -42968,11 +42605,11 @@
     "team": "github-maintainers",
     "repo": "hiero-ledger/governance",
     "members_active": 7,
-    "prs_opened": 87,
+    "prs_opened": 86,
     "reviews_given": 155,
     "merges_done": 61,
-    "issues_opened": 12,
-    "labels_applied": 9,
+    "issues_opened": 11,
+    "labels_applied": 8,
     "last_active": "2026-12-08 22:44:03+00:00"
    },
    {
@@ -43375,7 +43012,7 @@
     "team": "governance-write",
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 18,
-    "prs_opened": 398,
+    "prs_opened": 397,
     "reviews_given": 4546,
     "merges_done": 660,
     "issues_opened": 649,
@@ -43409,10 +43046,10 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 9,
     "prs_opened": 46,
-    "reviews_given": 1163,
-    "merges_done": 343,
-    "issues_opened": 325,
-    "labels_applied": 807,
+    "reviews_given": 1143,
+    "merges_done": 337,
+    "issues_opened": 317,
+    "labels_applied": 792,
     "last_active": "2026-12-28 11:17:37+00:00"
    },
    {
@@ -43474,11 +43111,11 @@
     "team": "governance-write",
     "repo": "hiero-ledger/governance",
     "members_active": 45,
-    "prs_opened": 195,
+    "prs_opened": 194,
     "reviews_given": 434,
     "merges_done": 213,
-    "issues_opened": 38,
-    "labels_applied": 10,
+    "issues_opened": 37,
+    "labels_applied": 9,
     "last_active": "2026-12-16 20:13:52+00:00"
    },
    {
@@ -44124,10 +43761,10 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 3,
     "prs_opened": 67,
-    "reviews_given": 1501,
-    "merges_done": 405,
-    "issues_opened": 317,
-    "labels_applied": 808,
+    "reviews_given": 1477,
+    "merges_done": 399,
+    "issues_opened": 309,
+    "labels_applied": 793,
     "last_active": "2026-12-28 23:35:13+00:00"
    },
    {
@@ -44156,11 +43793,11 @@
     "team": "hiero-agentic-support-committers",
     "repo": "hiero-ledger/governance",
     "members_active": 3,
-    "prs_opened": 77,
+    "prs_opened": 76,
     "reviews_given": 94,
     "merges_done": 42,
-    "issues_opened": 8,
-    "labels_applied": 1,
+    "issues_opened": 7,
+    "labels_applied": 0,
     "last_active": "2026-12-10 10:01:25+00:00"
    },
    {
@@ -44640,7 +44277,7 @@
     "team": "hiero-block-node-committers",
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 10,
-    "prs_opened": 653,
+    "prs_opened": 652,
     "reviews_given": 7051,
     "merges_done": 923,
     "issues_opened": 969,
@@ -45025,7 +44662,7 @@
     "team": "hiero-block-node-internal-contributors",
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 4,
-    "prs_opened": 381,
+    "prs_opened": 380,
     "reviews_given": 4390,
     "merges_done": 635,
     "issues_opened": 621,
@@ -45256,7 +44893,7 @@
     "team": "hiero-block-node-maintainers",
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 4,
-    "prs_opened": 287,
+    "prs_opened": 286,
     "reviews_given": 4407,
     "merges_done": 644,
     "issues_opened": 539,
@@ -46104,7 +45741,7 @@
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 37,
     "prs_opened": 2638,
-    "reviews_given": 10912,
+    "reviews_given": 10911,
     "merges_done": 2048,
     "issues_opened": 1953,
     "labels_applied": 1121,
@@ -48380,7 +48017,7 @@
     "team": "hiero-contracts-committers",
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 7,
-    "prs_opened": 166,
+    "prs_opened": 165,
     "reviews_given": 1369,
     "merges_done": 372,
     "issues_opened": 247,
@@ -51073,17 +50710,6 @@
    },
    {
     "team": "hiero-enterprise-java-committers",
-    "repo": "hiero-ledger/hiero-sdk-python",
-    "members_active": 1,
-    "prs_opened": 28,
-    "reviews_given": 409,
-    "merges_done": 67,
-    "issues_opened": 15,
-    "labels_applied": 25,
-    "last_active": "2026-12-28 23:35:13+00:00"
-   },
-   {
-    "team": "hiero-enterprise-java-committers",
     "repo": "hiero-ledger/hiero-website",
     "members_active": 2,
     "prs_opened": 70,
@@ -51092,6 +50718,17 @@
     "issues_opened": 75,
     "labels_applied": 101,
     "last_active": "2026-12-30 22:19:12+00:00"
+   },
+   {
+    "team": "hiero-enterprise-java-committers",
+    "repo": "hiero-ledger/hiero-sdk-python",
+    "members_active": 1,
+    "prs_opened": 28,
+    "reviews_given": 405,
+    "merges_done": 67,
+    "issues_opened": 15,
+    "labels_applied": 25,
+    "last_active": "2026-12-28 23:35:13+00:00"
    },
    {
     "team": "hiero-enterprise-java-committers",
@@ -51483,7 +51120,7 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 1,
     "prs_opened": 28,
-    "reviews_given": 409,
+    "reviews_given": 405,
     "merges_done": 67,
     "issues_opened": 15,
     "labels_applied": 25,
@@ -51647,7 +51284,7 @@
     "team": "hiero-ethereum-execution-spec-tests-committers",
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 2,
-    "prs_opened": 165,
+    "prs_opened": 164,
     "reviews_given": 1354,
     "merges_done": 372,
     "issues_opened": 233,
@@ -53056,7 +52693,7 @@
     "repo": "hiero-ledger/hiero-consensus-node",
     "members_active": 23,
     "prs_opened": 1155,
-    "reviews_given": 4230,
+    "reviews_given": 4229,
     "merges_done": 1142,
     "issues_opened": 1057,
     "labels_applied": 458,
@@ -53902,7 +53539,7 @@
     "team": "hiero-json-rpc-relay-committers",
     "repo": "hiero-ledger/hiero-block-node",
     "members_active": 3,
-    "prs_opened": 239,
+    "prs_opened": 238,
     "reviews_given": 2312,
     "merges_done": 528,
     "issues_opened": 457,
@@ -56916,11 +56553,11 @@
     "team": "hiero-sdk-good-first-issue-support",
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 7,
-    "prs_opened": 106,
-    "reviews_given": 1868,
-    "merges_done": 464,
-    "issues_opened": 363,
-    "labels_applied": 895,
+    "prs_opened": 105,
+    "reviews_given": 1843,
+    "merges_done": 458,
+    "issues_opened": 353,
+    "labels_applied": 878,
     "last_active": "2026-12-28 23:35:13+00:00"
    },
    {
@@ -56982,11 +56619,11 @@
     "team": "hiero-sdk-good-first-issue-support",
     "repo": "hiero-ledger/governance",
     "members_active": 4,
-    "prs_opened": 83,
+    "prs_opened": 82,
     "reviews_given": 97,
     "merges_done": 42,
-    "issues_opened": 8,
-    "labels_applied": 1,
+    "issues_opened": 7,
+    "labels_applied": 0,
     "last_active": "2026-12-10 10:01:25+00:00"
    },
    {
@@ -58259,10 +57896,10 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 8,
     "prs_opened": 159,
-    "reviews_given": 2471,
-    "merges_done": 512,
-    "issues_opened": 439,
-    "labels_applied": 1098,
+    "reviews_given": 2450,
+    "merges_done": 506,
+    "issues_opened": 431,
+    "labels_applied": 1083,
     "last_active": "2026-12-30 13:48:01+00:00"
    },
    {
@@ -58313,11 +57950,11 @@
     "team": "hiero-sdk-python-committers",
     "repo": "hiero-ledger/governance",
     "members_active": 2,
-    "prs_opened": 50,
+    "prs_opened": 49,
     "reviews_given": 35,
     "merges_done": 4,
-    "issues_opened": 3,
-    "labels_applied": 1,
+    "issues_opened": 2,
+    "labels_applied": 0,
     "last_active": "2026-10-28 07:38:15+00:00"
    },
    {
@@ -58490,10 +58127,10 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 5,
     "prs_opened": 194,
-    "reviews_given": 2943,
-    "merges_done": 676,
-    "issues_opened": 460,
-    "labels_applied": 1191,
+    "reviews_given": 2919,
+    "merges_done": 670,
+    "issues_opened": 452,
+    "labels_applied": 1176,
     "last_active": "2026-12-31 15:45:46+00:00"
    },
    {
@@ -58522,11 +58159,11 @@
     "team": "hiero-sdk-python-maintainers",
     "repo": "hiero-ledger/governance",
     "members_active": 3,
-    "prs_opened": 55,
+    "prs_opened": 54,
     "reviews_given": 35,
     "merges_done": 4,
-    "issues_opened": 3,
-    "labels_applied": 1,
+    "issues_opened": 2,
+    "labels_applied": 0,
     "last_active": "2026-10-28 07:38:15+00:00"
    },
    {
@@ -58786,11 +58423,11 @@
     "team": "hiero-sdk-python-triage",
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 5,
-    "prs_opened": 129,
-    "reviews_given": 2194,
-    "merges_done": 501,
-    "issues_opened": 416,
-    "labels_applied": 1072,
+    "prs_opened": 126,
+    "reviews_given": 2173,
+    "merges_done": 495,
+    "issues_opened": 406,
+    "labels_applied": 1055,
     "last_active": "2026-12-30 13:48:01+00:00"
    },
    {
@@ -58819,11 +58456,11 @@
     "team": "hiero-sdk-python-triage",
     "repo": "hiero-ledger/governance",
     "members_active": 2,
-    "prs_opened": 50,
+    "prs_opened": 49,
     "reviews_given": 35,
     "merges_done": 4,
-    "issues_opened": 3,
-    "labels_applied": 1,
+    "issues_opened": 2,
+    "labels_applied": 0,
     "last_active": "2026-10-28 07:38:15+00:00"
    },
    {
@@ -60096,10 +59733,10 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 8,
     "prs_opened": 76,
-    "reviews_given": 1592,
-    "merges_done": 409,
-    "issues_opened": 337,
-    "labels_applied": 829,
+    "reviews_given": 1567,
+    "merges_done": 403,
+    "issues_opened": 329,
+    "labels_applied": 814,
     "last_active": "2026-12-28 23:35:13+00:00"
    },
    {
@@ -60205,11 +59842,11 @@
     "team": "hiero-sdk-triage",
     "repo": "hiero-ledger/governance",
     "members_active": 11,
-    "prs_opened": 91,
+    "prs_opened": 90,
     "reviews_given": 110,
     "merges_done": 42,
-    "issues_opened": 8,
-    "labels_applied": 1,
+    "issues_opened": 7,
+    "labels_applied": 0,
     "last_active": "2026-12-29 10:23:33+00:00"
    },
    {
@@ -61042,7 +60679,7 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 2,
     "prs_opened": 28,
-    "reviews_given": 409,
+    "reviews_given": 405,
     "merges_done": 67,
     "issues_opened": 16,
     "labels_applied": 25,
@@ -61328,10 +60965,10 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 4,
     "prs_opened": 105,
-    "reviews_given": 1685,
-    "merges_done": 455,
-    "issues_opened": 339,
-    "labels_applied": 869,
+    "reviews_given": 1661,
+    "merges_done": 449,
+    "issues_opened": 331,
+    "labels_applied": 854,
     "last_active": "2026-12-31 15:45:46+00:00"
    },
    {
@@ -61371,11 +61008,11 @@
     "team": "hiero-website-committers",
     "repo": "hiero-ledger/governance",
     "members_active": 3,
-    "prs_opened": 77,
+    "prs_opened": 76,
     "reviews_given": 94,
     "merges_done": 42,
-    "issues_opened": 8,
-    "labels_applied": 1,
+    "issues_opened": 7,
+    "labels_applied": 0,
     "last_active": "2026-12-10 10:01:25+00:00"
    },
    {
@@ -61680,10 +61317,10 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 4,
     "prs_opened": 105,
-    "reviews_given": 1685,
-    "merges_done": 455,
-    "issues_opened": 339,
-    "labels_applied": 869,
+    "reviews_given": 1661,
+    "merges_done": 449,
+    "issues_opened": 331,
+    "labels_applied": 854,
     "last_active": "2026-12-31 15:45:46+00:00"
    },
    {
@@ -61712,11 +61349,11 @@
     "team": "hiero-website-maintainers",
     "repo": "hiero-ledger/governance",
     "members_active": 3,
-    "prs_opened": 77,
+    "prs_opened": 76,
     "reviews_given": 94,
     "merges_done": 42,
-    "issues_opened": 8,
-    "labels_applied": 1,
+    "issues_opened": 7,
+    "labels_applied": 0,
     "last_active": "2026-12-10 10:01:25+00:00"
    },
    {
@@ -64727,10 +64364,10 @@
     "repo": "hiero-ledger/hiero-sdk-python",
     "members_active": 1,
     "prs_opened": 39,
-    "reviews_given": 1091,
-    "merges_done": 338,
-    "issues_opened": 302,
-    "labels_applied": 783,
+    "reviews_given": 1071,
+    "merges_done": 332,
+    "issues_opened": 294,
+    "labels_applied": 768,
     "last_active": "2026-12-28 11:17:37+00:00"
    },
    {
@@ -64781,11 +64418,11 @@
     "team": "sdk-collaboration-hub-committers",
     "repo": "hiero-ledger/governance",
     "members_active": 5,
-    "prs_opened": 51,
+    "prs_opened": 50,
     "reviews_given": 43,
     "merges_done": 4,
-    "issues_opened": 3,
-    "labels_applied": 1,
+    "issues_opened": 2,
+    "labels_applied": 0,
     "last_active": "2026-10-28 07:38:15+00:00"
    },
    {

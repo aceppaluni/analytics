@@ -159,7 +159,7 @@
   }
  ],
  "row_count": 18,
- "generated_at": "2026-12-31T16:57:25.374861+00:00",
+ "generated_at": "2027-01-01T17:04:57.922095+00:00",
  "stale": false,
  "periods": {
   "7d": [
@@ -239,6 +239,13 @@
     "active_maintainers": 0,
     "committers": 11,
     "triage": 2
+   },
+   {
+    "repo": "hiero-cryptography",
+    "maintainers": 4,
+    "active_maintainers": 0,
+    "committers": 5,
+    "triage": 0
    },
    {
     "repo": "hiero-sdk-java",
@@ -388,6 +395,13 @@
     "triage": 0
    },
    {
+    "repo": "hiero-mirror-node",
+    "maintainers": 2,
+    "active_maintainers": 1,
+    "committers": 11,
+    "triage": 0
+   },
+   {
     "repo": "hiero-enterprise-java",
     "maintainers": 3,
     "active_maintainers": 1,
@@ -400,13 +414,6 @@
     "active_maintainers": 1,
     "committers": 8,
     "triage": 1
-   },
-   {
-    "repo": "hiero-cryptography",
-    "maintainers": 4,
-    "active_maintainers": 1,
-    "committers": 5,
-    "triage": 0
    },
    {
     "repo": "hiero-sdk-tck",
@@ -558,6 +565,13 @@
     "triage": 0
    },
    {
+    "repo": "hiero",
+    "maintainers": 16,
+    "active_maintainers": 0,
+    "committers": 0,
+    "triage": 0
+   },
+   {
     "repo": "hiero-hederium",
     "maintainers": 2,
     "active_maintainers": 1,
@@ -626,13 +640,6 @@
     "active_maintainers": 1,
     "committers": 13,
     "triage": 1
-   },
-   {
-    "repo": "hiero",
-    "maintainers": 16,
-    "active_maintainers": 1,
-    "committers": 0,
-    "triage": 0
    },
    {
     "repo": "tsc",
